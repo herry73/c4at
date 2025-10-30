@@ -33,6 +33,10 @@ You can connect to the server using a simple TCP client. For a quick test, you c
 
 nc localhost 6969
 
+Alternatively you can also use TelNet.
+
+telnet localhost 6969
+
 Once connected, you can type your messages and press enter to send them.
 
 # Constants
